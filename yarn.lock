@@ -2489,8 +2489,8 @@ __metadata:
   linkType: hard
 
 "@eslint/markdown@npm:^9.0.0":
-  version: 9.0.0
-  resolution: "@eslint/markdown@npm:9.0.0"
+  version: 9.1.0
+  resolution: "@eslint/markdown@npm:9.1.0"
   dependencies:
     "@eslint/core": "npm:^1.2.1"
     "@eslint/plugin-kit": "npm:^0.7.3"
@@ -2503,7 +2503,7 @@ __metadata:
     micromark-extension-gfm: "npm:^3.0.0"
     micromark-extension-math: "npm:^3.1.0"
     micromark-util-normalize-identifier: "npm:^2.0.1"
-  checksum: 10c0/69b6d86710d45dbeb6f9ee381cd014487aa10a14b4cec9818da07d07a8bd296fa78bde7e124daee56595ff3f20dd84d1a38c8df4bed429470b014060e3b8c324
+  checksum: 10c0/dc2e0f8124abc7e8e627a44e9b76629f939a570c8bc6c4db7f364c465f2dcd1ad902a7d70f671d419bf1f2fe44b5ed46b95c0b490cce50190e3aa46473fcbeeb
   languageName: node
   linkType: hard
 
