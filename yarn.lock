@@ -2592,6 +2592,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@isaacs/nonrecursive-glob-match@npm:^1.1.15":
+  version: 1.1.15
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.15"
+  checksum: 10c0/b6f8d858ac06ab85504438b9e89f0c88491487719a2a83e0157bff9dc539a6958fa1b4e63c7c9b385263a7d839bb416bfed6f7154df632aaecdce64f8ae9d7c8
+  languageName: node
+  linkType: hard
+
 "@jridgewell/gen-mapping@npm:0.4.0-beta.0":
   version: 0.4.0-beta.0
   resolution: "@jridgewell/gen-mapping@npm:0.4.0-beta.0"
@@ -4137,7 +4144,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^15.0.3, glob@npm:^15.0.9":
+"glob@npm:^15.0.19":
+  version: 15.0.21
+  resolution: "glob@npm:15.0.21"
+  dependencies:
+    minimatch: "npm:^11.0.33"
+    path-scurry: "npm:^4.1.8"
+  checksum: 10c0/61a3a1f95b7dc8cdcbca667feb445e415e94dddb141f1b3d5f4fb1d876ada2b5273ea6295c88f39bd675e6345fbaa41321e7f607060fac14ee19705630f83ee3
+  languageName: node
+  linkType: hard
+
+"glob@npm:^15.0.3":
   version: 15.0.20
   resolution: "glob@npm:15.0.20"
   dependencies:
@@ -5044,6 +5061,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"minimatch@npm:^11.0.33":
+  version: 11.0.33
+  resolution: "minimatch@npm:11.0.33"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.15"
+    brace-expansion: "npm:^5.1.6"
+  checksum: 10c0/ae1b4ae52bffefdcf7e991e20e9b72c902c076cecf749ddffd7e266b708404a172fe4a7b51d20fa16110b4518fa585daa12392b6d03acad2ea3c226d77f0cb77
+  languageName: node
+  linkType: hard
+
 "ms@npm:^2.1.3":
   version: 2.1.3
   resolution: "ms@npm:2.1.3"
@@ -5357,14 +5384,14 @@ __metadata:
   linkType: hard
 
 "rimraf@npm:^6.1.3":
-  version: 6.1.6
-  resolution: "rimraf@npm:6.1.6"
+  version: 6.1.7
+  resolution: "rimraf@npm:6.1.7"
   dependencies:
-    glob: "npm:^15.0.9"
+    glob: "npm:^15.0.19"
     package-json-from-dist: "npm:^1.0.1"
   bin:
     rimraf: dist/esm/bin.mjs
-  checksum: 10c0/797b39db45db783bbaa45b6bbe4bb0fdf96d9610da7a4e97472a9f042bd26c2384380f3118cc53c37dd4bb113b28a1a3c1944b6163a95aa8874100b3f91ad4cb
+  checksum: 10c0/f2b8160fe5c8815e4f720aa683179b27158dd57f950c17f0beee60781b6de5bf2cb4a3e4e16348bbb1a12c983056e2713580a6767fc26d7d8141bbb1bfaf8dc6
   languageName: node
   linkType: hard
 
